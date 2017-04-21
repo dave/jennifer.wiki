@@ -4,7 +4,7 @@ Hi, good question!
 
 I think any sufficiently complex code generation task would benefit from using jennifer. A simpler job will always be easier using templates, but as the complexity increases, this package will make more sense.
 
-A couple of problems I came up against:
+Here's a couple of problems I came up against when using templates for code generation:
 
 1) In the "imports" section... Did I use the `foo` package? The only call to `foo.Bar` might be conditional on some complex logic... It might be conditional in two separate places, with different logic! All that logic will need to somehow be in the imports section too or you'll end up with unused or missing imports.
 
